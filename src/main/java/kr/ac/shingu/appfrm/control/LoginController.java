@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.control;
+package kr.ac.shingu.appfrm.control;
 
 import java.util.List;
 import java.util.Optional;
@@ -16,9 +16,9 @@ import org.springframework.web.bind.annotation.ResponseBody;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;
-import kr.ac.shingu.soft.appfrm.repository.ChatUser;
-import kr.ac.shingu.soft.appfrm.repository.ChatUserRepository;
-import kr.ac.shingu.soft.appfrm.service.ChatService;
+import kr.ac.shingu.appfrm.repository.ChatUser;
+import kr.ac.shingu.appfrm.repository.ChatUserRepository;
+import kr.ac.shingu.appfrm.service.ChatService;
 
 @Controller
 @RequestMapping("/")

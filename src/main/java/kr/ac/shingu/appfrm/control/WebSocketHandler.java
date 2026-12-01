@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.control;
+package kr.ac.shingu.appfrm.control;
 
 import java.util.Map;
 import org.slf4j.Logger;
@@ -7,7 +7,7 @@ import org.springframework.web.socket.CloseStatus;
 import org.springframework.web.socket.TextMessage;
 import org.springframework.web.socket.WebSocketSession;
 import org.springframework.web.socket.handler.TextWebSocketHandler;
-import kr.ac.shingu.soft.appfrm.service.ChatService;
+import kr.ac.shingu.appfrm.service.ChatService;
 import net.minidev.json.JSONObject;
 import net.minidev.json.parser.JSONParser;
 

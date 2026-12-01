@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm;
+package kr.ac.shingu.appfrm;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.DisplayName;

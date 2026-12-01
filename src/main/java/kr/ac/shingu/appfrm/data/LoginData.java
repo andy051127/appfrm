@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.data;
+package kr.ac.shingu.appfrm.data;
 
 public class LoginData {
     private String userId;

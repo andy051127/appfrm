@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm;
+package kr.ac.shingu.appfrm;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -7,8 +7,8 @@ import org.springframework.web.socket.config.annotation.EnableWebSocket;
 import org.springframework.web.socket.config.annotation.WebSocketConfigurer;
 import org.springframework.web.socket.config.annotation.WebSocketHandlerRegistry;
 
-import kr.ac.shingu.soft.appfrm.control.WebSocketHandler;
-import kr.ac.shingu.soft.appfrm.service.ChatService;
+import kr.ac.shingu.appfrm.control.WebSocketHandler;
+import kr.ac.shingu.appfrm.service.ChatService;
 
 @Configuration // spring boot 실행시 자동으로 바로 실행
 @EnableWebSocket // websocket을 활성화

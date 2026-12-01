@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.control;
+package kr.ac.shingu.appfrm.control;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
@@ -19,8 +19,8 @@ import org.springframework.test.web.servlet.ResultActions;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 import org.springframework.web.context.WebApplicationContext;
 
-import kr.ac.shingu.soft.appfrm.repository.ChatUser;
-import kr.ac.shingu.soft.appfrm.repository.ChatUserRepository;
+import kr.ac.shingu.appfrm.repository.ChatUser;
+import kr.ac.shingu.appfrm.repository.ChatUserRepository;
 import net.minidev.json.JSONObject;
 
 @SpringBootTest

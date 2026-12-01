@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.control;
+package kr.ac.shingu.appfrm.control;
 
 import java.util.Optional;
 import org.slf4j.Logger;
@@ -8,10 +8,10 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;
-import kr.ac.shingu.soft.appfrm.data.LoginData;
-import kr.ac.shingu.soft.appfrm.data.ResponseData;
-import kr.ac.shingu.soft.appfrm.repository.ChatUser;
-import kr.ac.shingu.soft.appfrm.repository.ChatUserRepository;
+import kr.ac.shingu.appfrm.data.LoginData;
+import kr.ac.shingu.appfrm.data.ResponseData;
+import kr.ac.shingu.appfrm.repository.ChatUser;
+import kr.ac.shingu.appfrm.repository.ChatUserRepository;
 
 @RestController
 public class LoginRestController {

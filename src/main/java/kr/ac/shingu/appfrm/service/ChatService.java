@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.service;
+package kr.ac.shingu.appfrm.service;
 
 import java.io.IOException;
 import java.time.LocalDateTime;
@@ -15,8 +15,8 @@ import org.springframework.stereotype.Service;
 import org.springframework.web.socket.TextMessage;
 import org.springframework.web.socket.WebSocketSession;
 
-import kr.ac.shingu.soft.appfrm.repository.ChatMsg;
-import kr.ac.shingu.soft.appfrm.repository.ChatMsgRepository;
+import kr.ac.shingu.appfrm.repository.ChatMsg;
+import kr.ac.shingu.appfrm.repository.ChatMsgRepository;
 import net.minidev.json.JSONObject;
 
 @Service

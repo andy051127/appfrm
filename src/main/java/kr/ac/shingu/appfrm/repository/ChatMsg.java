@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.repository;
+package kr.ac.shingu.appfrm.repository;
 
 import java.time.LocalDateTime;
 

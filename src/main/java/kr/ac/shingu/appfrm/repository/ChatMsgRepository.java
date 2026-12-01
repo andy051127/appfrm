@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.repository;
+package kr.ac.shingu.appfrm.repository;
 
 import org.springframework.data.domain.Sort;
 import org.springframework.data.repository.CrudRepository;

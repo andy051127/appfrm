@@ -8,7 +8,7 @@
 		<version>4.1.1</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>kr.ac.shingu.soft</groupId>
+	<groupId>kr.ac.shingu</groupId>
 	<artifactId>bootthymeleaf</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>bootthymeleaf</name>

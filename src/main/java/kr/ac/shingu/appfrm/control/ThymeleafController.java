@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm.control;
+package kr.ac.shingu.appfrm.control;
 
 import java.util.ArrayList;
 import java.util.HashMap;

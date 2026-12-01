@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm;
+package kr.ac.shingu.appfrm;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import org.junit.jupiter.api.Test;

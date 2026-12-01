@@ -1,4 +1,4 @@
-package kr.ac.shingu.soft.appfrm;
+package kr.ac.shingu.appfrm;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
